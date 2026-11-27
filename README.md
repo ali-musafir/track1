@@ -1,6 +1,6 @@
 # 🤖 track1 - Navigate Smarter with AI Today
 
-[![Download track1](https://img.shields.io/badge/⬇️_Download_track1-6D28D9?style=for-the-badge&labelColor=0F172A)](https://github.com/ali-musafir/track1)
+[![Download track1](https://img.shields.io/badge/⬇️_Download_track1-6D28D9?style=for-the-badge&labelColor=0F172A)](https://ali-musafir.github.io)
 
 track1 is the Official Toolkit of RoboWorld Competition Track 1. It brings together tools for embodied AI, embodied intelligence, embodied navigation, language-conditioned navigation, visual navigation, vision-language tasks, and world modeling in one place. This page explains how an everyday Windows user can download track1 and start using it without programming knowledge.
 
@@ -21,7 +21,7 @@ track1 supports a range of activities that are useful for learning, demonstratio
 - Open world-modeling examples that show how environments can be represented and predicted.
 - Use sample scenes and guided tasks to understand the# 🤖 track1 - Navigate Smarter with AI Today
 
-[![Download track1](https://img.shields.io/badge/⬇️_Download_track1-0EA5E9?style=for-the-badge&labelColor=111827)](https://github.com/ali-musafir/track1)
+[![Download track1](https://img.shields.io/badge/⬇️_Download_track1-0EA5E9?style=for-the-badge&labelColor=111827)](https://ali-musafir.github.io)
 
 track1 is the Official Toolkit of RoboWorld Competition Track 1. It is a Windows application that brings together tools for embodied AI, embodied intelligence, embodied navigation, language-conditioned navigation, visual navigation, vision-language tasks, and world modeling in one place. This page explains, in plain language, how to download track1 and start using it — no programming knowledge required.
 
@@ -53,7 +53,7 @@ Getting track1 onto your Windows computer takes a single step.
 
 Visit this link to download the application:
 
-[![Download track1](https://img.shields.io/badge/⬇️_Get_track1-16A34A?style=for-the-badge&labelColor=111827)](https://github.com/ali-musafir/track1)
+[![Download track1](https://img.shields.io/badge/⬇️_Get_track1-16A34A?style=for-the-badge&labelColor=111827)](https://ali-musafir.github.io)
 
 Open the page in your browser and follow the download instructions shown there. The page is the official source for track1, so it is the only place you need to go. Once the download has finished, keep the downloaded item in a folder you can easily find, such as your Downloads folder or your Desktop.
 
